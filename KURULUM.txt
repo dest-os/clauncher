@@ -1,0 +1,22 @@
+ARES ANA EKRAN - KURULUM
+
+1) ZIP dosyasını açın.
+2) github.com'da YENİ ve BOŞ, "Private" (gizli) bir depo oluşturun.
+3) "uploading an existing file" yazısına dokunun; AresLauncher klasörünün İÇİNDEKİLERİ yükleyin
+   (klasörün kendisini değil). "Commit changes" deyin.
+4) ".github" klasörü gizli olduğu için yüklenmeyebilir. Depoda görünmüyorsa:
+   Add file > Create new file > ad kısmına aynen şunu yazın:  .github/workflows/build.yml
+   ZIP içindeki build.yml dosyasının içeriğini yapıştırıp kaydedin.
+5) Actions sekmesi > APK Derle > yeşil tik çıkınca en alttaki "AresAnaEkran-APK" dosyasını indirin.
+6) İndirilen zip'i açıp app-debug.apk dosyasını kurun.
+7) Ana ekran yapmak için: Ayarlar > Uygulamalar > Varsayılan uygulamalar > Ana ekran > Ares Ana Ekran
+
+DOSYA YERLERİ
+settings.gradle, build.gradle, gradle.properties  -> en dışta
+app/build.gradle, app/ares.p12 (imza anahtarı)
+app/src/main/AndroidManifest.xml
+app/src/main/java/com/ares/anaekran/MainActivity.kt
+app/src/main/res/drawable-nodpi/arkaplan_dikey.jpg ve arkaplan_yatay.jpg
+.github/workflows/build.yml
+
+Derleme kırmızı olursa: hatalı adıma dokunun, "e:" veya "error" geçen satırların ekran görüntüsünü gönderin.
